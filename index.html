@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Producción de Bioimágenes - UCASAL</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Descubrí la carrera de Producción de Bioimágenes de la UCASAL. Una experiencia interactiva de diagnóstico médico, tecnología y salud.">
+  <meta name="keywords" content="UCASAL, Bioimagenes, Radiología, Tomografía, Resonancia, Medicina Nuclear, Salta">
+  <meta name="author" content="Universidad Católica de Salta">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Orbitron:wght@500;700;900&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+
+  <!-- Background Scanlines & Glows -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+  <div class="scanlines"></div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="top-bar">
+    <div class="logo-container">
+      <img src="assets/logo_ucasal.png" alt="Logo UCASAL" id="ucasal-logo" class="logo-img">
+      <div class="logo-divider"></div>
+      <div class="brand-text">
+        <span class="brand-title">BIOIMÁGENES</span>
+        <span class="brand-sub">EXPERIENCIA FERIA UCASAL</span>
+      </div>
+    </div>
+    <div class="progress-bar-container">
+      <div class="progress-bar-fill" id="reading-progress"></div>
+    </div>
+  </header>
+
+  <!-- Interactive Sidebar Indicator -->
+  <nav class="side-nav">
+    <ul class="nav-links">
+      <li class="active"><a href="#inicio" title="Inicio"><i class="fa-solid fa-house"></i></a></li>
+      <li><a href="#que-hacemos" title="¿Qué hacemos?"><i class="fa-solid fa-circle-question"></i></a></li>
+      <li><a href="#tecnologias" title="Tecnologías"><i class="fa-solid fa-microscope"></i></a></li>
+      <li><a href="#un-dia" title="Un día en Bioimágenes"><i class="fa-solid fa-user-doctor"></i></a></li>
+      <li><a href="#futuro" title="Tu Futuro"><i class="fa-solid fa-briefcase"></i></a></li>
+      <li><a href="#contacto" title="Inscribirme"><i class="fa-solid fa-graduation-cap"></i></a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content Container -->
+  <main class="main-container">
+
+    <!-- PANTALLA INICIAL (HERO) -->
+    <section id="inicio" class="hero-section">
+      <div class="hero-content">
+        <div class="hero-tag animate-pulse">EXPOSICIÓN TECNOLÓGICA</div>
+        <h1 class="hero-title">¿Te gustaría ver el interior del cuerpo humano <span class="text-glow-cyan">sin una cirugía?</span></h1>
+        <h2 class="hero-subtitle">Descubrí Producción de Bioimágenes</h2>
+        <button class="cta-primary-btn" id="start-btn">
+          Comenzar <i class="fa-solid fa-bolt"></i>
+        </button>
+      </div>
+
+      <div class="hero-visual">
+        <div class="scanner-frame">
+          <div class="scanner-laser"></div>
+          
+          <!-- Interactive Scan Hologram (X-Ray Brain Silhouette) -->
+          <svg class="svg-scanner" viewBox="0 0 400 400" width="100%" height="100%">
+            <!-- Grid Lines -->
+            <line x1="0" y1="100" x2="400" y2="100" stroke="rgba(0, 240, 255, 0.08)" stroke-width="1" />
+            <line x1="0" y1="200" x2="400" y2="200" stroke="rgba(0, 240, 255, 0.08)" stroke-width="1" />
+            <line x1="0" y1="300" x2="400" y2="300" stroke="rgba(0, 240, 255, 0.08)" stroke-width="1" />
+            <line x1="100" y1="0" x2="100" y2="400" stroke="rgba(0, 240, 255, 0.08)" stroke-width="1" />
+            <line x1="200" y1="0" x2="200" y2="400" stroke="rgba(0, 240, 255, 0.08)" stroke-width="1" />
+            <line x1="300" y1="0" x2="300" y2="400" stroke="rgba(0, 240, 255, 0.08)" stroke-width="1" />
+            
+            <!-- Scan Concentric Circles -->
+            <circle cx="200" cy="200" r="150" fill="none" stroke="rgba(0, 240, 255, 0.15)" stroke-width="1" stroke-dasharray="10 5" />
+            <circle cx="200" cy="200" r="100" fill="none" stroke="rgba(0, 240, 255, 0.25)" stroke-width="2" />
+            <circle cx="200" cy="200" r="40" fill="none" stroke="rgba(200, 16, 46, 0.3)" stroke-width="2" stroke-dasharray="3 3" />
+            
+            <!-- Scan target paths -->
+            <path class="scan-brain-path" d="M200,100 C250,100 290,130 290,190 C290,220 275,240 265,255 C255,270 245,285 225,295 C210,300 205,307 200,307 C195,307 190,300 175,295 C155,285 145,270 135,255 C125,240 110,220 110,190 C110,130 150,100 200,100 Z" fill="none" stroke="#00f0ff" stroke-width="3" />
+            <path class="scan-brain-fill" d="M200,100 C250,100 290,130 290,190 C290,220 275,240 265,255 C255,270 245,285 225,295 C210,300 205,307 200,307 C195,307 190,300 175,295 C155,285 145,270 135,255 C125,240 110,220 110,190 C110,130 150,100 200,100 Z" fill="rgba(0, 240, 255, 0.05)" />
+            
+            <!-- Crosshairs -->
+            <line x1="200" y1="50" x2="200" y2="350" stroke="rgba(0, 240, 255, 0.3)" stroke-width="1.5" stroke-dasharray="5 5" />
+            <line x1="50" y1="200" x2="350" y2="200" stroke="rgba(0, 240, 255, 0.3)" stroke-width="1.5" stroke-dasharray="5 5" />
+            
+            <!-- Tech Labels -->
+            <text x="295" y="115" fill="#00f0ff" font-family="Orbitron" font-size="10" letter-spacing="1">SCANNING...</text>
+            <text x="35" y="345" fill="#c8102e" font-family="Orbitron" font-size="10">SYS: ACTIVE</text>
+            <text x="295" y="345" fill="#00f0ff" font-family="Orbitron" font-size="10">UCASAL v1.0</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 1: ¿QUÉ HACEMOS? -->
+    <section id="que-hacemos" class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">¿Qué hacemos en Bioimágenes?</h2>
+        <p class="section-subtitle">Explicado de forma sencilla y directa.</p>
+      </div>
+
+      <div class="about-grid">
+        <!-- Card 1 -->
+        <div class="about-card" id="about-card-1">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-x-ray text-glow-cyan"></i>
+          </div>
+          <h3>Obtenemos imágenes</h3>
+          <p>Operamos equipos de última generación para obtener radiografías, tomografías, resonancias y otros estudios del interior del cuerpo.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="about-card" id="about-card-2">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-heart-pulse text-glow-red"></i>
+          </div>
+          <h3>Ayudamos al diagnóstico</h3>
+          <p>Nuestras imágenes permiten a los médicos detectar enfermedades, lesiones y fracturas a tiempo, salvando vidas sin necesidad de cirugías.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="about-card" id="about-card-3">
+          <div class="card-icon-wrapper">
+            <i class="fa-solid fa-laptop-medical text-glow-cyan"></i>
+          </div>
+          <h3>Trabajamos con tecnología avanzada</h3>
+          <p>Controlamos consolas digitales y software inteligente en hospitales y clínicas de alta complejidad, estando a la vanguardia de la salud.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: EXPLORÁ NUESTRA TECNOLOGÍA -->
+    <section id="tecnologias" class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Explorá nuestra tecnología</h2>
+        <p class="section-subtitle">Hacé clic en cada tecnología para ver el equipo real, conocer de qué se trata y descubrir un dato curioso.</p>
+      </div>
+
+      <div class="tech-layout">
+        <!-- Tech Cards Grid -->
+        <div class="tech-grid" id="tech-cards-container">
+          <!-- Card Rayos X -->
+          <div class="tech-item-card active" data-tech="rx">
+            <div class="tech-item-icon"><i class="fa-solid fa-bolt"></i></div>
+            <h4>Rayos X</h4>
+          </div>
+          <!-- Card Tomografía -->
+          <div class="tech-item-card" data-tech="tc">
+            <div class="tech-item-icon"><i class="fa-solid fa-circle-notch"></i></div>
+            <h4>Tomografía</h4>
+          </div>
+          <!-- Card Resonancia -->
+          <div class="tech-item-card" data-tech="rm">
+            <div class="tech-item-icon"><i class="fa-solid fa-magnet"></i></div>
+            <h4>Resonancia Magnética</h4>
+          </div>
+          <!-- Card Ecografía -->
+          <div class="tech-item-card" data-tech="eco">
+            <div class="tech-item-icon"><i class="fa-solid fa-wave-square"></i></div>
+            <h4>Ecografía</h4>
+          </div>
+          <!-- Card Medicina Nuclear -->
+          <div class="tech-item-card" data-tech="mn">
+            <div class="tech-item-icon"><i class="fa-solid fa-atom"></i></div>
+            <h4>Medicina Nuclear</h4>
+          </div>
+          <!-- Card Hemodinamia -->
+          <div class="tech-item-card" data-tech="hemo">
+            <div class="tech-item-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+            <h4>Hemodinamia</h4>
+          </div>
+        </div>
+
+        <!-- Tech Dynamic Display Panel -->
+        <div class="tech-display-panel" id="tech-display-panel">
+          <div class="tech-display-grid">
+            <div class="tech-display-visual">
+              <div class="tech-laser-scan"></div>
+              <img src="assets/rayos_x.png" alt="Rayos X" id="tech-display-img" class="tech-image-showcase">
+            </div>
+            <div class="tech-display-info">
+              <h3 id="tech-display-title">Rayos X</h3>
+              <p class="tech-description-text" id="tech-display-desc">Obtención rápida de imágenes del esqueleto y pulmones utilizando dosis mínimas de radiación controlada.</p>
+              
+              <div class="fun-fact-container">
+                <div class="fun-fact-header">
+                  <i class="fa-solid fa-lightbulb"></i>
+                  <span>¿SABÍAS QUÉ?</span>
+                </div>
+                <p class="fun-fact-text" id="tech-display-fact">El primer rayo X de la historia se tomó en 1895. ¡Hizo visible los huesos de una mano humana por primera vez!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: UN DÍA EN BIOIMÁGENES -->
+    <section id="un-dia" class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Un día en Bioimágenes</h2>
+        <p class="section-subtitle">¿Cómo es el trabajo diario de un profesional? Seguí los pasos de la jornada.</p>
+      </div>
+
+      <div class="stepper-container">
+        <!-- Step Indicators -->
+        <div class="step-indicators">
+          <div class="step-indicator active" data-step="1">
+            <span class="step-num">1</span>
+            <span class="step-text">Recibimos</span>
+          </div>
+          <div class="step-line"></div>
+          <div class="step-indicator" data-step="2">
+            <span class="step-num">2</span>
+            <span class="step-text">Preparamos</span>
+          </div>
+          <div class="step-line"></div>
+          <div class="step-indicator" data-step="3">
+            <span class="step-num">3</span>
+            <span class="step-text">Operamos</span>
+          </div>
+          <div class="step-line"></div>
+          <div class="step-indicator" data-step="4">
+            <span class="step-num">4</span>
+            <span class="step-text">Obtenemos</span>
+          </div>
+          <div class="step-line"></div>
+          <div class="step-indicator" data-step="5">
+            <span class="step-num">5</span>
+            <span class="step-text">Colaboramos</span>
+          </div>
+        </div>
+
+        <!-- Step Content Viewer -->
+        <div class="step-card" id="step-card">
+          <div class="step-card-grid">
+            <div class="step-card-icon-area">
+              <div class="step-laser-scan"></div>
+              <img src="assets/paso1.png" alt="Paso 1" id="step-img" class="step-image-showcase">
+            </div>
+            <div class="step-card-info">
+              <span class="step-badge" id="step-badge">PASO 1 DE 5</span>
+              <h3 id="step-title">Recibimos al paciente</h3>
+              <p id="step-desc">Le damos la bienvenida, controlamos su orden médica, respondemos sus dudas con empatía y explicamos detalladamente en qué consiste el estudio para transmitirle tranquilidad.</p>
+              
+              <div class="step-buttons">
+                <button class="step-btn prev-btn disabled" id="prev-step-btn"><i class="fa-solid fa-chevron-left"></i> Anterior</button>
+                <button class="step-btn next-btn" id="next-step-btn">Siguiente <i class="fa-solid fa-chevron-right"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: ¿TE IMAGINÁS TRABAJANDO EN ESTO? -->
+    <section id="futuro" class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">¿Te imaginás trabajando en esto?</h2>
+        <p class="section-subtitle">El campo profesional te espera con tecnología de punta y un propósito claro.</p>
+      </div>
+
+      <div class="work-showcase">
+        <div class="work-grid">
+          <!-- Work Card 1: Hospitales y Clinicas -->
+          <div class="work-card">
+            <div class="work-image-wrapper">
+              <img src="assets/hemodinamia.png" alt="Hospitales y Clínicas" class="work-img">
+              <div class="work-overlay-glow"></div>
+            </div>
+            <div class="work-info-box">
+              <h3>Hospitales y Clínicas</h3>
+              <p>Formá parte de servicios médicos integrales públicos y privados de alta complejidad.</p>
+            </div>
+          </div>
+
+          <!-- Work Card 2: Tomografia -->
+          <div class="work-card">
+            <div class="work-image-wrapper">
+              <img src="assets/tomografia.jpg" alt="Tomografía" class="work-img">
+              <div class="work-overlay-glow"></div>
+            </div>
+            <div class="work-info-box">
+              <h3>Centros de Tomografía</h3>
+              <p>Especializate en reconstrucciones anatómicas 3D detalladas para diagnósticos críticos.</p>
+            </div>
+          </div>
+
+          <!-- Work Card 3: Resonancia -->
+          <div class="work-card">
+            <div class="work-image-wrapper">
+              <img src="assets/resonancia.png" alt="Resonancia" class="work-img">
+              <div class="work-overlay-glow"></div>
+            </div>
+            <div class="work-info-box">
+              <h3>Servicios de Resonancia</h3>
+              <p>Operá campos magnéticos potentes para evaluar el cerebro, ligamentos y articulaciones sin radiación.</p>
+            </div>
+          </div>
+
+          <!-- Work Card 4: Medicina Nuclear -->
+          <div class="work-card">
+            <div class="work-image-wrapper">
+              <img src="assets/medicina_nuclear.jpg" alt="Medicina Nuclear" class="work-img">
+              <div class="work-overlay-glow"></div>
+            </div>
+            <div class="work-info-box">
+              <h3>Medicina Nuclear</h3>
+              <p>Explorá el funcionamiento molecular y celular de los órganos utilizando trazadores biológicos.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Central Messaging Banners -->
+        <div class="messages-container">
+          <div class="message-banner">
+            <i class="fa-solid fa-microscope"></i>
+            <span>Trabajá con tecnología de última generación.</span>
+          </div>
+          <div class="message-banner accent-red">
+            <i class="fa-solid fa-heart-circle-check"></i>
+            <span>Ayudá a mejorar diagnósticos.</span>
+          </div>
+          <div class="message-banner">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>Formá parte del futuro de la salud.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN FINAL (CIERRE Y CONTACTO) -->
+    <section id="contacto" class="final-section">
+      <div class="final-card-container">
+        <div class="final-badge animate-pulse"><i class="fa-solid fa-heart-pulse"></i> TU FUTURO COMIENZA AQUÍ</div>
+        <h2 class="final-title">"Las imágenes pueden cambiar una vida"</h2>
+        <h3 class="final-subtitle">Producción de Bioimágenes</h3>
+        <p class="final-institution">Universidad Católica de Salta</p>
+
+        <div class="final-content-grid">
+          <!-- QR Code and Call to action -->
+          <div class="final-qr-block">
+            <div class="qr-wrapper">
+              <img src="assets/qr_inscripcion.png" alt="QR Inscripciones" class="qr-img">
+              <div class="qr-corner corner-tl"></div>
+              <div class="qr-corner corner-tr"></div>
+              <div class="qr-corner corner-bl"></div>
+              <div class="qr-corner corner-br"></div>
+            </div>
+            <p class="qr-caption">Escaneá el código para preinscribirte o recibir más información</p>
+          </div>
+
+          <!-- Contact info / Actions -->
+          <div class="final-info-block">
+            <div class="contact-details">
+              <div class="contact-item">
+                <i class="fa-solid fa-globe"></i>
+                <div>
+                  <h4>Sitio Web Oficial</h4>
+                  <a href="https://www.ucasal.edu.ar" target="_blank">www.ucasal.edu.ar</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                  <h4>Consultas e Informes</h4>
+                  <a href="mailto:informes@ucasal.edu.ar">informes@ucasal.edu.ar</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <h4>Sede UCASAL Jujuy</h4>
+                  <span>San Salvador de Jujuy</span>
+                </div>
+              </div>
+            </div>
+
+            <button class="cta-primary-btn w-full" id="more-info-btn">
+              Conocé más sobre la carrera <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <footer class="footer-bar">
+        <p>© 2026 Universidad Católica de Salta. Todos los derechos reservados.</p>
+        <p>Experiencia Universitaria Diseñada para Stands de Exposición</p>
+      </footer>
+    </section>
+
+  </main>
+
+  <!-- POPUP INFORMATIVO / MODAL -->
+  <div class="modal-overlay hidden" id="info-modal">
+    <div class="info-modal-box">
+      <button class="close-modal-btn" id="close-modal-btn"><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-header-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+      <h3>¡Formá parte de UCASAL!</h3>
+      <p class="modal-text">La carrera de <strong>Licenciatura en Producción de Bioimágenes</strong> tiene una duración de 5 años (con título intermedio de Técnico Universitario en Radiología a los 3 años). Desarrollarás competencias científicas, tecnológicas y humanas para liderar equipos en los centros de salud más avanzados de Argentina y el mundo.</p>
+      
+      <div class="modal-bullet-list">
+        <div class="bullet-item"><i class="fa-solid fa-check text-glow-cyan"></i> Prácticas preprofesionales en sanatorios asociados desde segundo año.</div>
+        <div class="bullet-item"><i class="fa-solid fa-check text-glow-cyan"></i> Formación en inteligencia artificial aplicada a la salud.</div>
+        <div class="bullet-item"><i class="fa-solid fa-check text-glow-cyan"></i> Rápida salida laboral con alta demanda a nivel nacional.</div>
+      </div>
+      
+      <button class="cta-primary-btn w-full" id="close-modal-cta">Cerrar y Volver</button>
+    </div>
+  </div>
+
+  <!-- Javascript File -->
+  <script src="app.js"></script>
+</body>
+</html>
